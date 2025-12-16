@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+
+:root{
+    --color-primario: #f51827;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "Roboto condensed", sans-serif;
+}
+
+body{
+    background-color: white;
+}
+
+.header-nav-list{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    color: white;
+    gap: 32px;
+    align-items: center;
+}
+
+.header-nav-item:hover {
+    cursor: pointer;
+    color: var(--color-primario)
+}
+
+header{
+    display: flex;
+    justify-items: center;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: black;
+}
+
+.header-content{
+    max-width: 1400px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    .header-logo-container {
+        width: 160px;
+        height: 30;
+        fill: var(--color-primario);
+        cursor: pointer;
+}
+
+    .btn-right{
+        display: flex;
+        flex-direction: row;
+        cursor: pointer;
+        height: 70px;
+        align-items: center;
+        gap: 30px;
+}
+
+.header-actions{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    gap: 30px;
+}
+
+.btn-primary{
+    border: none;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    display: inline;
+    display: flex;
+    justify-content: center;
+}
+
+.bi-search{
+    color: white;
+    font-size: 20px;
+}
+
+.bi-search:hover{
+    color: #f51827;
+}
+
+.btn-secondary{
+    border: none;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    display: inline;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
+
+.btn-secondary:hover{
+    color: #f51827;
+}
